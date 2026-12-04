@@ -1,5 +1,5 @@
 # Python 101 demo script
-# Run with: python python_101_demo.py
+# Run with: python python_101_all_in_one.py
 
 import random
 from datetime import date
@@ -112,7 +112,7 @@ def lists_and_dictionaries():
     print("After removing:", tasks)
 
     client = {"name": "Jane", "service": "Social media management", "active": True}
-    client["email"] = "jane.k@gmail.com"
+    client["email"] = "jane@example.com"
     print()
     for key, value in client.items():
         print(f"{key}: {value}")
